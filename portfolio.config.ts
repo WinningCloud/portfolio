@@ -26,7 +26,7 @@ export const portfolio = {
    * Canonical origin, e.g. "https://example.com". Left empty, the Vercel
    * production address is used. NEXT_PUBLIC_SITE_URL overrides both.
    */
-  url: "",
+  url: "https://farhann.cv",
 
   /**
    * Usernames only, never full URLs - the code builds the links and the stats
