@@ -18,6 +18,24 @@
     "runtime": 25
   },
   {
+    "title": "86 Eighty-Six",
+    "section": "favorites",
+    "status": "Completed",
+    "episodes": 23,
+    "year": 2021,
+    "cover": "/anime/86-eighty-six.webp",
+    "url": "https://anilist.co/anime/116589",
+    "genres": [
+      "Action",
+      "Drama",
+      "Mecha",
+      "Sci-Fi"
+    ],
+    "score": 83,
+    "studio": "A-1 Pictures",
+    "runtime": 24
+  },
+  {
     "title": "Monster",
     "section": "favorites",
     "status": "Completed",
@@ -282,5 +300,96 @@
     "score": 71,
     "studio": "P.A.WORKS",
     "runtime": 24
+  },
+  {
+    "title": "Steins;Gate",
+    "section": "watched",
+    "status": "Completed",
+    "episodes": 24,
+    "year": 2011,
+    "cover": "/anime/steins-gate.webp",
+    "url": "https://anilist.co/anime/9253",
+    "genres": [
+      "Drama",
+      "Psychological",
+      "Sci-Fi",
+      "Thriller"
+    ],
+    "score": 89,
+    "studio": "WHITE FOX",
+    "runtime": 24
+  },
+  {
+    "title": "A Silent Voice",
+    "section": "watched",
+    "status": "Completed",
+    "episodes": null,
+    "year": 2016,
+    "note": "Movie",
+    "cover": "/anime/a-silent-voice.webp",
+    "url": "https://anilist.co/anime/20954",
+    "genres": [
+      "Drama",
+      "Romance",
+      "Slice of Life"
+    ],
+    "score": 88,
+    "studio": "Kyoto Animation",
+    "runtime": 130
+  },
+  {
+    "title": "Cyberpunk: Edgerunners",
+    "section": "watched",
+    "status": "Completed",
+    "episodes": 10,
+    "year": 2022,
+    "cover": "/anime/cyberpunk-edgerunners.webp",
+    "url": "https://anilist.co/anime/120377",
+    "genres": [
+      "Action",
+      "Drama",
+      "Psychological",
+      "Sci-Fi"
+    ],
+    "score": 85,
+    "studio": "TRIGGER",
+    "runtime": 24
+  },
+  {
+    "title": "Odd Taxi",
+    "section": "watched",
+    "status": "Completed",
+    "episodes": 13,
+    "year": 2021,
+    "cover": "/anime/odd-taxi.webp",
+    "url": "https://anilist.co/anime/128547",
+    "genres": [
+      "Drama",
+      "Mystery",
+      "Psychological",
+      "Thriller"
+    ],
+    "score": 85,
+    "studio": "OLM",
+    "runtime": 24
+  },
+  {
+    "title": "Erased",
+    "section": "watched",
+    "status": "Completed",
+    "episodes": 12,
+    "year": 2016,
+    "cover": "/anime/erased.webp",
+    "url": "https://anilist.co/anime/21234",
+    "genres": [
+      "Drama",
+      "Mystery",
+      "Psychological",
+      "Supernatural",
+      "Thriller"
+    ],
+    "score": 81,
+    "studio": "A-1 Pictures",
+    "runtime": 23
   }
 ]

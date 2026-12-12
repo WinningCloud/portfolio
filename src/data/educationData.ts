@@ -4,18 +4,25 @@ export type Education = {
   cgpa: string;
   dates: string;
   location: string;
-  /** Schooling before the degree, shown as one quiet line. */
-  earlier?: string;
+  logo: string;
+  /** Schooling before the degree, shown as a second, quieter entry. */
+  earlier?: { school: string; detail: string; dates: string; logo: string };
   coursework: string[];
 };
 
 export const education: Education = {
   school: "BSA Crescent Institute of Science and Technology",
   degree: "B.Tech Computer Science and Engineering",
-  cgpa: "9.43 / 10.0",
+  cgpa: "9.57 / 10.0",
   dates: "Aug 2024 - May 2028",
   location: "Chennai, India",
-  earlier: "Before that: Kendriya Vidyalaya, AFS Tambaram (CBSE), 2022 - 2024",
+  logo: "/education/crescent.webp",
+  earlier: {
+    school: "Kendriya Vidyalaya, AFS Tambaram",
+    detail: "Class 12, CBSE",
+    dates: "2022 - 2024",
+    logo: "/education/kendriya-vidyalaya.webp",
+  },
   coursework: [
     "Data Structures",
     "Object Oriented Programming",
