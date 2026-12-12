@@ -194,39 +194,3 @@ body {
 
 }
 
-/* Colour for icons, chips and badges. The element (or a parent) carries the
-   two custom properties from tint() in src/data/colors.ts. Kept outside any
-   layer on purpose, so these win over the neutral utility classes beside them. */
-.tint-icon {
-  color: var(--c);
-  opacity: 1;
-}
-.tint-chip {
-  border-color: color-mix(in srgb, var(--c) 45%, transparent);
-  background-color: color-mix(in srgb, var(--c) 8%, transparent);
-}
-.tint-chip:hover {
-  background-color: color-mix(in srgb, var(--c) 16%, transparent);
-}
-.tint-text {
-  color: color-mix(in srgb, var(--c) 62%, #09090b);
-}
-.tint-fill {
-  background-color: var(--c);
-}
-.dark .tint-icon {
-  color: var(--c-dark);
-}
-.dark .tint-chip {
-  border-color: color-mix(in srgb, var(--c-dark) 42%, transparent);
-  background-color: color-mix(in srgb, var(--c-dark) 11%, transparent);
-}
-.dark .tint-chip:hover {
-  background-color: color-mix(in srgb, var(--c-dark) 20%, transparent);
-}
-.dark .tint-text {
-  color: color-mix(in srgb, var(--c-dark) 74%, white);
-}
-.dark .tint-fill {
-  background-color: var(--c-dark);
-}

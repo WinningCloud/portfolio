@@ -20,6 +20,12 @@ interface ContributionLevel {
   cell: string;
 }
 
+interface Calendar {
+  totalContributions: number;
+  months: ContributionMonth[];
+  weeks: ContributionWeek[];
+}
+
 interface TooltipState {
   count: number;
   date: string;
@@ -28,9 +34,10 @@ interface TooltipState {
 }
 
 export function GithubGraph() {
-  const [weeks, setWeeks] = useState<ContributionWeek[]>([]);
-  const [months, setMonths] = useState<ContributionMonth[]>([]);
-  const [totalContributions, setTotalContributions] = useState(0);
+  const [rolling, setRolling] = useState<Calendar | null>(null);
+  const [byYear, setByYear] = useState<Record<string, Calendar>>({});
+  // null is the default view: the trailing twelve months.
+  const [selectedYear, setSelectedYear] = useState<string | null>(null);
   const [loading, setLoading] = useState(true);
   const [tooltip, setTooltip] = useState<TooltipState | null>(null);
 
@@ -54,15 +61,14 @@ export function GithubGraph() {
 
   useEffect(() => {
     const fetchContributions = async () => {
-      const cacheKey = "github_contributions";
+      const cacheKey = "github_contributions_v2";
       const cachedData = typeof window !== "undefined" ? localStorage.getItem(cacheKey) : null;
       
       if (cachedData) {
         try {
           const parsed = JSON.parse(cachedData);
-          setWeeks(parsed.weeks);
-          setMonths(parsed.months || []);
-          setTotalContributions(parsed.totalContributions);
+          setRolling(parsed.calendar);
+          setByYear(parsed.years || {});
           setLoading(false);
         } catch {
           setLoading(true);
@@ -76,18 +82,12 @@ export function GithubGraph() {
         const response = await fetch("/api/github", { method: "POST" });
 
         const data = await response.json();
-        const calendar = data?.calendar;
         
-        if (calendar) {
-          setWeeks(calendar.weeks);
-          setMonths(calendar.months);
-          setTotalContributions(calendar.totalContributions);
+        if (data?.calendar) {
+          setRolling(data.calendar);
+          setByYear(data.years || {});
           if (typeof window !== "undefined") {
-            localStorage.setItem(cacheKey, JSON.stringify({
-              weeks: calendar.weeks,
-              months: calendar.months,
-              totalContributions: calendar.totalContributions
-            }));
+            localStorage.setItem(cacheKey, JSON.stringify(data));
           }
         }
       } catch (error) {
@@ -153,12 +153,18 @@ export function GithubGraph() {
   };
 
   const defaultMonths = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+  const years = Object.keys(byYear).sort((a, b) => Number(b) - Number(a));
+  const calendar = (selectedYear ? byYear[selectedYear] : rolling) ?? null;
+  const weeks = calendar?.weeks ?? [];
+  const totalContributions = calendar?.totalContributions ?? 0;
+  const months = calendar?.months ?? [];
   const displayMonths = months.length > 0 ? months.map(m => m.name.substring(0, 3)) : defaultMonths;
   const graphWeeks = weeks.length > 0 ? weeks : emptyWeeks;
+  const period = selectedYear ? `in ${selectedYear}` : "in the last year";
   const graphStatus =
     loading && totalContributions === 0
       ? "Loading GitHub contribution activity"
-      : `${totalContributions} GitHub activities in the last year`;
+      : `${totalContributions} GitHub activities ${period}`;
   const dashedLineMask = {
     maskImage: "repeating-linear-gradient(to right, black 0, black 1px, transparent 1px, transparent 6px)",
     WebkitMaskImage: "repeating-linear-gradient(to right, black 0, black 1px, transparent 1px, transparent 6px)",
@@ -199,11 +205,38 @@ export function GithubGraph() {
       </div>
 
       <p id="github-activity-summary" className="sr-only">
-        Calendar heatmap showing daily GitHub contribution counts for {portfolio.handles.github} over the last year. Scroll horizontally to inspect all weeks.
+        Calendar heatmap showing daily GitHub contribution counts for {portfolio.handles.github} {period}.
       </p>
 
       {/* Graph content — sits directly on the page background */}
       <div className="relative py-4">
+        {years.length > 0 && (
+          <div className="mb-3 flex flex-wrap gap-1.5" role="group" aria-label="Choose a year">
+            {[null, ...years].map((year) => {
+              const active = year === selectedYear;
+
+              return (
+                <button
+                  key={year ?? "rolling"}
+                  type="button"
+                  aria-pressed={active}
+                  onClick={() => {
+                    setSelectedYear(year);
+                    setTooltip(null);
+                  }}
+                  className={`cursor-pointer rounded-md border px-2 py-0.5 text-[11px] font-medium transition-colors ${
+                    active
+                      ? "border-zinc-900 bg-zinc-900 text-white dark:border-zinc-100 dark:bg-zinc-100 dark:text-zinc-900"
+                      : "border-black/10 bg-zinc-100 text-zinc-600 hover:text-zinc-900 dark:border-white/10 dark:bg-zinc-900 dark:text-zinc-400 dark:hover:text-zinc-100"
+                  }`}
+                >
+                  {year ?? "Last 12 months"}
+                </button>
+              );
+            })}
+          </div>
+        )}
+
         <div className="w-full">
           <div>
             <div className="mb-2 flex w-full justify-between text-[10px] text-zinc-400 dark:text-zinc-500">
@@ -212,7 +245,12 @@ export function GithubGraph() {
               ))}
             </div>
 
-            <div className="grid grid-cols-[repeat(53,minmax(0,1fr))] gap-x-[2px]" role="img" aria-label={graphStatus}>
+            <div
+              className="grid gap-x-[2px]"
+              style={{ gridTemplateColumns: `repeat(${graphWeeks.length}, minmax(0, 1fr))` }}
+              role="img"
+              aria-label={graphStatus}
+            >
               {loading && weeks.length === 0
                 ? Array.from({ length: 53 }).map((_, colIndex) => (
                     <div key={colIndex} className="flex flex-col gap-[2px]">

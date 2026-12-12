@@ -219,6 +219,43 @@ export default async function ProjectPage({ params }: { params: Promise<{ slug: 
             })}
           </div>
         </div>
+
+        {project.gallery && project.gallery.length > 0 && (
+          <>
+            {/* Dashed Divider before Gallery */}
+            <div className="relative mt-8 mb-6">
+              <div className="absolute left-[-100vw] right-[-100vw] h-0 border-b border-black/30 dark:border-white/[0.15] pointer-events-none" style={{ maskImage: 'repeating-linear-gradient(to right, black 0, black 1px, transparent 1px, transparent 6px)', WebkitMaskImage: 'repeating-linear-gradient(to right, black 0, black 1px, transparent 1px, transparent 6px)' }} />
+              <div className="absolute left-0 w-[2px] h-[2px] bg-black/50 dark:bg-white/[0.25] -translate-x-1/2 translate-y-[-1px] pointer-events-none z-20" />
+              <div className="absolute right-0 w-[2px] h-[2px] bg-black/50 dark:bg-white/[0.25] translate-x-1/2 translate-y-[-1px] pointer-events-none z-20" />
+            </div>
+
+            <div>
+              <h2 className="text-[16px] font-bold text-zinc-900 dark:text-zinc-50 tracking-tight mb-4">Gallery</h2>
+              <div className={`grid grid-cols-1 gap-3 ${project.gallery.length > 1 ? "sm:grid-cols-2" : ""}`}>
+                {project.gallery.map((image) => (
+                  <figure key={image.src}>
+                    <a
+                      href={image.src}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      aria-label={`Open full image: ${image.alt}`}
+                      className="group block relative aspect-[16/10] rounded-lg overflow-hidden border border-black/10 dark:border-white/[0.15] bg-zinc-100 dark:bg-[#0a0a0a]"
+                    >
+                      <Image
+                        src={image.src}
+                        alt={image.alt}
+                        fill
+                        sizes="(min-width: 768px) 20vw, 100vw"
+                        className="object-contain transition-transform duration-300 group-hover:scale-[1.02]"
+                      />
+                    </a>
+                    <figcaption className="mt-1.5 text-[12px] leading-snug text-zinc-500 dark:text-zinc-400">{image.alt}</figcaption>
+                  </figure>
+                ))}
+              </div>
+            </div>
+          </>
+        )}
       </div>
     </div>
   );

@@ -2,11 +2,11 @@ import raw from "./anime.json";
 
 export type AnimeStatus = "Watching" | "Completed" | "On hold" | "Dropped";
 
-export type AnimeSectionId = "watching" | "favorites" | "recent" | "classics" | "movies" | "more";
+export type AnimeSectionId = "watching" | "favorites" | "watched";
 
 export type Anime = {
   title: string;
-  /** Which group the title shows under on /anime. Unknown or missing ids fall into "more". */
+  /** Which group the title shows under on /anime. Unknown or missing ids fall into "watched". */
   section?: AnimeSectionId;
   status: AnimeStatus;
   episodes: number | null;
@@ -25,17 +25,14 @@ export type Anime = {
 
 /** Display order of the groups on /anime. Empty groups are skipped. */
 export const animeSectionDefs: { id: AnimeSectionId; title: string }[] = [
-  { id: "watching", title: "Watching now" },
-  { id: "favorites", title: "All-time favorites" },
-  { id: "recent", title: "Recently watched" },
-  { id: "classics", title: "Classics" },
-  { id: "movies", title: "Movies" },
-  { id: "more", title: "Also watched" },
+  { id: "watching", title: "Currently watching" },
+  { id: "favorites", title: "All-time favourites" },
+  { id: "watched", title: "All watched" },
 ];
 
 const all = raw as Anime[];
 const knownIds = new Set(animeSectionDefs.map((s) => s.id));
-const sectionOf = (a: Anime): AnimeSectionId => (a.section && knownIds.has(a.section) ? a.section : "more");
+const sectionOf = (a: Anime): AnimeSectionId => (a.section && knownIds.has(a.section) ? a.section : "watched");
 
 /**
  * The list lives in `anime.json`. Each block's `section` picks its group, and

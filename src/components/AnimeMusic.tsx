@@ -1,9 +1,8 @@
 import Image from "next/image";
-import { tint } from "@/data/colors";
 import Link from "next/link";
-import { portfolio } from "~/portfolio.config";
 import { animeList, animeStats } from "@/data/animeData";
-import { allArtists, featuredArtists, musicScenes, nowPlaying } from "@/data/musicData";
+import { onRepeat, songs } from "@/data/musicData";
+import { ScrollRow } from "@/components/ScrollRow";
 
 const dashedX = {
   maskImage:
@@ -12,10 +11,8 @@ const dashedX = {
     "repeating-linear-gradient(to right, black 0, black 1px, transparent 1px, transparent 6px)",
 } as const;
 
-/** Homepage teaser. The full list, covers and scenes live at /anime. */
+/** Homepage teaser. The full watch list and the other songs live at /anime. */
 export function AnimeMusic() {
-  const featured = animeList.slice(0, 8);
-
   return (
     <div className="relative pt-6 pb-2 flex flex-col gap-5">
       <div className="relative group">
@@ -23,7 +20,7 @@ export function AnimeMusic() {
         <div className="relative flex flex-col overflow-hidden rounded-[6px] border border-black/5 bg-zinc-50 shadow-sm shadow-black/5 dark:border-white/5 dark:bg-[#09090b] dark:shadow-lg dark:shadow-black/80">
           <header className="flex flex-wrap items-center gap-x-2 gap-y-1 px-4 pt-3 pb-2.5">
             <h3 className="text-[14px] font-bold tracking-tight text-zinc-900 dark:text-zinc-100">Anime</h3>
-            <span className="text-[12px] text-zinc-400 dark:text-zinc-600">{portfolio.sampleAnimeMusic ? "sample picks, mine are on the way" : "everything I have watched"}</span>
+            <span className="text-[12px] text-zinc-400 dark:text-zinc-600">what I watch</span>
             <span className="ml-auto font-mono text-[11px] tabular-nums text-zinc-400 dark:text-zinc-600">
               {animeStats.total} titles · {animeStats.episodes.toLocaleString()} episodes
             </span>
@@ -31,65 +28,83 @@ export function AnimeMusic() {
 
           <div className="h-px bg-black/30 dark:bg-white/[0.15]" style={dashedX} />
 
-          <div className="grid grid-cols-4 gap-3 p-4 sm:grid-cols-8">
-            {featured.map((a) => (
-              <div key={a.title} className="group/card relative">
-                <div className="relative aspect-[2/3] w-full overflow-hidden rounded-[5px] border border-black/5 bg-zinc-100 dark:border-white/5 dark:bg-[#0a0a0a]">
-                  {a.cover ? (
+          {/* Six posters at a time, three on phones. */}
+          <div className="px-2 py-4">
+            <ScrollRow name="anime">
+              {animeList.map((a) => (
+                <Link
+                  key={a.title}
+                  href="/anime"
+                  title={a.title}
+                  className="group/card min-w-0 shrink-0 basis-[calc((100%-1.5rem)/3)] snap-start sm:basis-[calc((100%-3.75rem)/6)]"
+                >
+                  <div className="relative aspect-[2/3] w-full overflow-hidden rounded-[5px] border border-black/5 bg-zinc-100 dark:border-white/5 dark:bg-[#0a0a0a]">
+                    {a.cover ? (
+                      <Image
+                        src={a.cover}
+                        alt=""
+                        fill
+                        sizes="(min-width: 640px) 80px, 28vw"
+                        quality={70}
+                        className="object-cover transition-transform duration-500 motion-safe:group-hover/card:scale-[1.04]"
+                        draggable={false}
+                      />
+                    ) : null}
+                  </div>
+                  <p className="mt-1.5 truncate text-[11px] font-medium text-zinc-600 dark:text-zinc-400">{a.title}</p>
+                </Link>
+              ))}
+            </ScrollRow>
+          </div>
+
+          <div className="h-px bg-black/30 dark:bg-white/[0.15]" style={dashedX} />
+
+          <div className="flex items-center gap-2 px-4 pt-3.5">
+            <h3 className="text-[14px] font-bold tracking-tight text-zinc-900 dark:text-zinc-100">Music</h3>
+            <span className="text-[12px] text-zinc-400 dark:text-zinc-600">what I play</span>
+            <span className="ml-auto font-mono text-[11px] tabular-nums text-zinc-400 dark:text-zinc-600">{songs.length} songs</span>
+          </div>
+
+          {/* Four covers at a time, three on phones. */}
+          <div className="px-2 py-3">
+            <ScrollRow name="songs" interval={3500}>
+              {songs.map((song) => (
+                <a
+                  key={song.id}
+                  href={`https://open.spotify.com/track/${song.id}`}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  title={`${song.title} by ${song.artist}`}
+                  className="group/card min-w-0 shrink-0 basis-[calc((100%-1.5rem)/3)] snap-start sm:basis-[calc((100%-2.25rem)/4)]"
+                >
+                  <div className="relative aspect-square w-full overflow-hidden rounded-[5px] border border-black/5 bg-zinc-100 dark:border-white/5 dark:bg-[#0a0a0a]">
                     <Image
-                      src={a.cover}
-                      alt={a.title}
+                      src={song.cover}
+                      alt=""
                       fill
-                      sizes="(min-width: 640px) 10vw, 22vw"
+                      sizes="(min-width: 640px) 120px, 28vw"
                       quality={70}
                       className="object-cover transition-transform duration-500 motion-safe:group-hover/card:scale-[1.04]"
                       draggable={false}
                     />
-                  ) : null}
-                </div>
-                <p className="mt-1.5 truncate text-[11px] font-medium text-zinc-600 dark:text-zinc-400">{a.title}</p>
-              </div>
-            ))}
-          </div>
-
-          <div className="h-px bg-black/30 dark:bg-white/[0.15]" style={dashedX} />
-
-          <div className="flex flex-col gap-3 px-4 py-3.5">
-            <div className="flex flex-wrap items-center gap-x-2 gap-y-1">
-              <h3 className="text-[14px] font-bold tracking-tight text-zinc-900 dark:text-zinc-100">Music</h3>
-              <span className="text-[12px] text-zinc-400 dark:text-zinc-600">
-                {portfolio.sampleAnimeMusic ? "sample picks, mine are on the way" : `${musicScenes.length} scenes, no loyalty to any`}
-              </span>
-            </div>
-            <div className="flex flex-wrap gap-1.5">
-              {featuredArtists.map((a) => (
-                <span
-                  key={a}
-                  style={tint(a)}
-                  className="tint-chip tint-text rounded-[6px] border border-black/30 bg-zinc-100 px-2.5 py-1 text-[12px] font-medium text-zinc-600 dark:border-white/[0.15] dark:bg-[#0a0a0a] dark:text-zinc-400"
-                >
-                  {a}
-                </span>
+                  </div>
+                  <p className="mt-1.5 truncate text-[11px] font-medium text-zinc-600 dark:text-zinc-400">{song.title}</p>
+                </a>
               ))}
-              <span className="px-1 py-1 font-mono text-[11px] text-zinc-400 dark:text-zinc-600">
-                +{allArtists.length - featuredArtists.length} more
-              </span>
-            </div>
+            </ScrollRow>
           </div>
 
-          <div className="h-px bg-black/30 dark:bg-white/[0.15]" style={dashedX} />
-
-          <div className="px-4 py-3.5">
-            <div className="flex items-baseline gap-2 pb-2.5">
+          <div className="px-4 pb-3.5">
+            <div className="flex items-baseline gap-2 pb-2">
               <p className="font-mono text-[10px] font-medium uppercase tracking-wider text-zinc-400 dark:text-zinc-600">
                 On repeat
               </p>
-              <span className="font-mono text-[10px] text-zinc-400 dark:text-zinc-600">{nowPlaying.artist}</span>
+              <span className="truncate font-mono text-[10px] text-zinc-400 dark:text-zinc-600">{onRepeat.artist}</span>
             </div>
             <div className="overflow-hidden rounded-[10px]">
               <iframe
-                title={`${nowPlaying.title} by ${nowPlaying.artist} on Spotify`}
-                src={`https://open.spotify.com/embed/track/${nowPlaying.trackId}?utm_source=generator`}
+                title={`${onRepeat.title} by ${onRepeat.artist} on Spotify`}
+                src={`https://open.spotify.com/embed/track/${onRepeat.id}?utm_source=generator`}
                 width="100%"
                 height="152"
                 frameBorder="0"

@@ -1,201 +1,21 @@
 [
   {
-    "title": "Black Clover",
+    "title": "Fullmetal Alchemist: Brotherhood",
     "section": "watching",
-    "status": "Completed",
-    "episodes": 170,
-    "year": 2017,
-    "cover": "/anime/black-clover.webp",
-    "url": "https://anilist.co/anime/97940",
-    "genres": [
-      "Action",
-      "Adventure",
-      "Comedy",
-      "Fantasy"
-    ],
-    "score": 79,
-    "studio": "Studio Pierrot",
-    "runtime": 24
-  },
-  {
-    "title": "One Piece",
-    "section": "favorites",
     "status": "Watching",
-    "episodes": 1130,
-    "year": 1999,
-    "cover": "/anime/one-piece.webp",
-    "url": "https://anilist.co/anime/21",
+    "episodes": 64,
+    "year": 2009,
+    "cover": "/anime/fullmetal-alchemist-brotherhood.webp",
+    "url": "https://anilist.co/anime/5114",
     "genres": [
       "Action",
       "Adventure",
-      "Comedy",
-      "Drama"
-    ],
-    "score": 87,
-    "studio": "Toei Animation",
-    "runtime": 24
-  },
-  {
-    "title": "Naruto Shippuden",
-    "section": "favorites",
-    "status": "Completed",
-    "episodes": 500,
-    "year": 2007,
-    "cover": "/anime/naruto-shippuden.webp",
-    "url": "https://anilist.co/anime/1735",
-    "genres": [
-      "Action",
-      "Adventure",
-      "Comedy",
       "Drama",
-      "Fantasy",
-      "Supernatural"
+      "Fantasy"
     ],
-    "score": 82,
-    "studio": "Studio Pierrot",
-    "runtime": 23
-  },
-  {
-    "title": "Attack on Titan",
-    "section": "favorites",
-    "status": "Completed",
-    "episodes": 25,
-    "year": 2013,
-    "note": "Completed (89)",
-    "cover": "/anime/attack-on-titan.webp",
-    "url": "https://anilist.co/anime/16498",
-    "genres": [
-      "Action",
-      "Drama",
-      "Fantasy",
-      "Mystery"
-    ],
-    "score": 85,
-    "studio": "WIT STUDIO",
-    "runtime": 24
-  },
-  {
-    "title": "Tomodachi Game",
-    "section": "favorites",
-    "status": "Completed",
-    "episodes": 12,
-    "year": 2022,
-    "note": "Manga: 127 · ONA",
-    "cover": "/anime/tomodachi-game.webp",
-    "url": "https://anilist.co/anime/141014",
-    "genres": [
-      "Drama",
-      "Mystery",
-      "Psychological",
-      "Thriller"
-    ],
-    "score": 76,
-    "studio": "Okuruto Noboru",
-    "runtime": 23
-  },
-  {
-    "title": "Classroom of the Elite",
-    "section": "favorites",
-    "status": "Completed",
-    "episodes": 12,
-    "year": 2017,
-    "cover": "/anime/classroom-of-the-elite.webp",
-    "url": "https://anilist.co/anime/98659",
-    "genres": [
-      "Drama",
-      "Psychological"
-    ],
-    "score": 76,
-    "studio": "Lerche",
-    "runtime": 24
-  },
-  {
-    "title": "My Hero Academia",
-    "section": "favorites",
-    "status": "Completed",
-    "episodes": 13,
-    "year": 2016,
-    "note": "completed",
-    "cover": "/anime/my-hero-academia.webp",
-    "url": "https://anilist.co/anime/21459",
-    "genres": [
-      "Action",
-      "Adventure",
-      "Comedy"
-    ],
-    "score": 77,
+    "score": 90,
     "studio": "bones",
-    "runtime": 24
-  },
-  {
-    "title": "Vinland Saga",
-    "section": "favorites",
-    "status": "Completed",
-    "episodes": 24,
-    "year": 2019,
-    "cover": "/anime/vinland-saga.webp",
-    "url": "https://anilist.co/anime/101348",
-    "genres": [
-      "Action",
-      "Adventure",
-      "Drama"
-    ],
-    "score": 87,
-    "studio": "WIT STUDIO",
-    "runtime": 24
-  },
-  {
-    "title": "Code Geass: Lelouch of the Rebellion",
-    "section": "favorites",
-    "status": "Completed",
-    "episodes": 25,
-    "year": 2006,
-    "cover": "/anime/code-geass.webp",
-    "url": "https://anilist.co/anime/1575",
-    "genres": [
-      "Action",
-      "Drama",
-      "Mecha",
-      "Sci-Fi"
-    ],
-    "score": 85,
-    "studio": "Sunrise",
-    "runtime": 24
-  },
-  {
-    "title": "Dragon Ball Super",
-    "section": "favorites",
-    "status": "Completed",
-    "episodes": 131,
-    "year": 2015,
-    "cover": "/anime/dragon-ball-super-series.webp",
-    "url": "https://anilist.co/anime/21175",
-    "genres": [
-      "Action",
-      "Adventure",
-      "Comedy",
-      "Fantasy"
-    ],
-    "score": 73,
-    "studio": "Toei Animation",
-    "runtime": 24
-  },
-  {
-    "title": "Hunter x Hunter",
-    "section": "favorites",
-    "status": "Completed",
-    "episodes": 62,
-    "year": 1999,
-    "cover": "/anime/hunter-x-hunter.webp",
-    "url": "https://anilist.co/anime/136",
-    "genres": [
-      "Action",
-      "Adventure",
-      "Fantasy"
-    ],
-    "score": 83,
-    "studio": "Nippon Animation",
-    "runtime": 23
+    "runtime": 25
   },
   {
     "title": "Monster",
@@ -216,271 +36,60 @@
     "runtime": 24
   },
   {
-    "title": "Solo Leveling",
+    "title": "Vinland Saga",
     "section": "favorites",
     "status": "Completed",
-    "episodes": 12,
-    "year": 2024,
-    "note": "Manga: 170 chapters of Manwa",
-    "cover": "/anime/solo-leveling.webp",
-    "url": "https://anilist.co/anime/151807",
+    "episodes": 24,
+    "year": 2019,
+    "cover": "/anime/vinland-saga.webp",
+    "url": "https://anilist.co/anime/101348",
     "genres": [
       "Action",
       "Adventure",
-      "Fantasy"
-    ],
-    "score": 80,
-    "studio": "A-1 Pictures",
-    "runtime": 24
-  },
-  {
-    "title": "Parasyte -the maxim-",
-    "section": "recent",
-    "status": "Completed",
-    "episodes": 24,
-    "year": 2014,
-    "cover": "/anime/parasyte.webp",
-    "url": "https://anilist.co/anime/20623",
-    "genres": [
-      "Action",
-      "Drama",
-      "Horror",
-      "Psychological",
-      "Sci-Fi"
-    ],
-    "score": 81,
-    "studio": "MADHOUSE",
-    "runtime": 24
-  },
-  {
-    "title": "One Outs",
-    "section": "recent",
-    "status": "Completed",
-    "episodes": 25,
-    "year": 2008,
-    "cover": "/anime/one-outs.webp",
-    "url": "https://anilist.co/anime/5040",
-    "genres": [
-      "Psychological",
-      "Sports"
-    ],
-    "score": 81,
-    "studio": "MADHOUSE",
-    "runtime": 23
-  },
-  {
-    "title": "Steins;Gate",
-    "section": "recent",
-    "status": "Completed",
-    "episodes": 24,
-    "year": 2011,
-    "note": "Completed without movie",
-    "cover": "/anime/steins-gate.webp",
-    "url": "https://anilist.co/anime/9253",
-    "genres": [
-      "Drama",
-      "Psychological",
-      "Sci-Fi",
-      "Thriller"
-    ],
-    "score": 89,
-    "studio": "WHITE FOX",
-    "runtime": 24
-  },
-  {
-    "title": "Assassination Classroom",
-    "section": "recent",
-    "status": "Completed",
-    "episodes": 22,
-    "year": 2015,
-    "note": "completed",
-    "cover": "/anime/assasination-classroom.webp",
-    "url": "https://anilist.co/anime/20755",
-    "genres": [
-      "Action",
-      "Comedy",
-      "Drama",
-      "Supernatural"
-    ],
-    "score": 79,
-    "studio": "Lerche",
-    "runtime": 23
-  },
-  {
-    "title": "Summer Time Rendering",
-    "section": "recent",
-    "status": "Completed",
-    "episodes": 25,
-    "year": 2022,
-    "note": "completed",
-    "cover": "/anime/summer-time-rendering.webp",
-    "url": "https://anilist.co/anime/129201",
-    "genres": [
-      "Action",
-      "Drama",
-      "Mystery",
-      "Supernatural"
-    ],
-    "score": 83,
-    "studio": "OLM",
-    "runtime": 24
-  },
-  {
-    "title": "Lazarus",
-    "section": "recent",
-    "status": "Completed",
-    "episodes": 13,
-    "year": 2025,
-    "cover": "/anime/lazarus.webp",
-    "url": "https://anilist.co/anime/167336",
-    "genres": [
-      "Action",
-      "Sci-Fi",
-      "Thriller"
-    ],
-    "score": 70,
-    "studio": "MAPPA",
-    "runtime": 24
-  },
-  {
-    "title": "Sakamoto Days",
-    "section": "recent",
-    "status": "Completed",
-    "episodes": 11,
-    "year": 2025,
-    "note": "Manga: 180 · ONA",
-    "cover": "/anime/sakomoto-days.webp",
-    "url": "https://anilist.co/anime/177709",
-    "genres": [
-      "Action",
-      "Comedy"
-    ],
-    "score": 76,
-    "studio": "TMS Entertainment",
-    "runtime": 24
-  },
-  {
-    "title": "Gachiakuta",
-    "section": "recent",
-    "status": "Completed",
-    "episodes": 24,
-    "year": 2025,
-    "cover": "/anime/gachiakuta.webp",
-    "url": "https://anilist.co/anime/178025",
-    "genres": [
-      "Action",
-      "Drama",
-      "Fantasy"
-    ],
-    "score": 82,
-    "studio": "bones film",
-    "runtime": 24
-  },
-  {
-    "title": "Dan Da Dan",
-    "section": "recent",
-    "status": "Completed",
-    "episodes": 12,
-    "year": 2024,
-    "cover": "/anime/dandadan.webp",
-    "url": "https://anilist.co/anime/171018",
-    "genres": [
-      "Action",
-      "Comedy",
-      "Drama",
-      "Romance"
-    ],
-    "score": 83,
-    "studio": "Science SARU",
-    "runtime": 24
-  },
-  {
-    "title": "Kaiju No. 8",
-    "section": "recent",
-    "status": "Completed",
-    "episodes": 12,
-    "year": 2024,
-    "cover": "/anime/kaiju-no-8.webp",
-    "url": "https://anilist.co/anime/153288",
-    "genres": [
-      "Action",
-      "Sci-Fi"
-    ],
-    "score": 81,
-    "studio": "Production I.G",
-    "runtime": 24
-  },
-  {
-    "title": "Wind Breaker",
-    "section": "recent",
-    "status": "Completed",
-    "episodes": 13,
-    "year": 2024,
-    "cover": "/anime/windbreaker.webp",
-    "url": "https://anilist.co/anime/163270",
-    "genres": [
-      "Action",
-      "Comedy",
       "Drama"
     ],
-    "score": 77,
-    "studio": "CloverWorks",
+    "score": 87,
+    "studio": "WIT STUDIO",
     "runtime": 24
   },
   {
-    "title": "Ninja Kamui",
-    "section": "recent",
+    "title": "Takopi's Original Sin",
+    "section": "favorites",
     "status": "Completed",
-    "episodes": 13,
-    "year": 2024,
-    "cover": "/anime/ninja-kamui.webp",
-    "url": "https://anilist.co/anime/151639",
+    "episodes": 6,
+    "year": 2025,
+    "cover": "/anime/takopis-original-sin.webp",
+    "url": "https://anilist.co/anime/185407",
     "genres": [
-      "Action",
-      "Adventure",
       "Drama",
+      "Psychological",
       "Sci-Fi"
     ],
-    "score": 64,
-    "studio": "E&H Production",
+    "score": 86,
+    "studio": "ENISHIYA",
     "runtime": 23
   },
   {
-    "title": "Dragon Ball DAIMA",
-    "section": "recent",
+    "title": "Attack on Titan",
+    "section": "watched",
     "status": "Completed",
-    "episodes": 20,
-    "year": 2024,
-    "cover": "/anime/dragon-ball-daima.webp",
-    "url": "https://anilist.co/anime/170083",
+    "episodes": 25,
+    "year": 2013,
+    "cover": "/anime/attack-on-titan.webp",
+    "url": "https://anilist.co/anime/16498",
     "genres": [
       "Action",
-      "Adventure"
+      "Drama",
+      "Fantasy",
+      "Mystery"
     ],
-    "score": 75,
+    "score": 85,
+    "studio": "WIT STUDIO",
     "runtime": 24
-  },
-  {
-    "title": "Naruto",
-    "section": "classics",
-    "status": "Completed",
-    "episodes": 220,
-    "year": 2002,
-    "cover": "/anime/naruto.webp",
-    "url": "https://anilist.co/anime/20",
-    "genres": [
-      "Action",
-      "Adventure",
-      "Comedy",
-      "Drama"
-    ],
-    "score": 80,
-    "studio": "Studio Pierrot",
-    "runtime": 23
   },
   {
     "title": "Death Note",
-    "section": "classics",
+    "section": "watched",
     "status": "Completed",
     "episodes": 37,
     "year": 2006,
@@ -497,379 +106,47 @@
     "runtime": 23
   },
   {
-    "title": "Dragon Ball",
-    "section": "classics",
+    "title": "Your Lie in April",
+    "section": "watched",
     "status": "Completed",
-    "episodes": 153,
-    "year": 1986,
-    "cover": "/anime/dragon-ball.webp",
-    "url": "https://anilist.co/anime/223",
-    "genres": [
-      "Action",
-      "Adventure",
-      "Comedy",
-      "Fantasy"
-    ],
-    "score": 78,
-    "studio": "Toei Animation",
-    "runtime": 25
-  },
-  {
-    "title": "Dragon Ball Z",
-    "section": "classics",
-    "status": "Completed",
-    "episodes": 291,
-    "year": 1989,
-    "cover": "/anime/dragon-ball-z.webp",
-    "url": "https://anilist.co/anime/813",
-    "genres": [
-      "Action",
-      "Adventure",
-      "Comedy",
-      "Fantasy"
-    ],
-    "score": 81,
-    "studio": "Toei Animation",
-    "runtime": 24
-  },
-  {
-    "title": "Dragon Ball Z Kai",
-    "section": "classics",
-    "status": "Completed",
-    "episodes": 97,
-    "year": 2009,
-    "cover": "/anime/dragon-ball-z-kai.webp",
-    "url": "https://anilist.co/anime/6033",
-    "genres": [
-      "Action",
-      "Adventure",
-      "Comedy"
-    ],
-    "score": 77,
-    "studio": "Toei Animation",
-    "runtime": 23
-  },
-  {
-    "title": "One-Punch Man",
-    "section": "classics",
-    "status": "Completed",
-    "episodes": 12,
-    "year": 2015,
-    "cover": "/anime/one-punch-man.webp",
-    "url": "https://anilist.co/anime/21087",
-    "genres": [
-      "Action",
-      "Comedy",
-      "Sci-Fi",
-      "Supernatural"
-    ],
-    "score": 82,
-    "studio": "MADHOUSE",
-    "runtime": 24
-  },
-  {
-    "title": "Hajime no Ippo: The Fighting!",
-    "section": "classics",
-    "status": "Completed",
-    "episodes": 75,
-    "year": 2000,
-    "cover": "/anime/hajime-no-ipo.webp",
-    "url": "https://anilist.co/anime/263",
-    "genres": [
-      "Comedy",
-      "Drama",
-      "Sports"
-    ],
-    "score": 87,
-    "studio": "MADHOUSE",
-    "runtime": 23
-  },
-  {
-    "title": "Haikyu!!",
-    "section": "classics",
-    "status": "Completed",
-    "episodes": 25,
+    "episodes": 22,
     "year": 2014,
-    "cover": "/anime/haikyu.webp",
-    "url": "https://anilist.co/anime/20464",
-    "genres": [
-      "Comedy",
-      "Drama",
-      "Sports"
-    ],
-    "score": 83,
-    "studio": "Production I.G",
-    "runtime": 24
-  },
-  {
-    "title": "Devil May Cry",
-    "section": "classics",
-    "status": "Completed",
-    "episodes": 12,
-    "year": 2007,
-    "cover": "/anime/devil-may-cry.webp",
-    "url": "https://anilist.co/anime/1726",
-    "genres": [
-      "Action",
-      "Fantasy"
-    ],
-    "score": 67,
-    "studio": "MADHOUSE",
-    "runtime": 24
-  },
-  {
-    "title": "Your Name.",
-    "section": "movies",
-    "status": "Completed",
-    "episodes": 1,
-    "year": 2016,
-    "note": "Movie · Movie",
-    "cover": "/anime/your-name.webp",
-    "url": "https://anilist.co/anime/21519",
+    "cover": "/anime/your-lie-in-april.webp",
+    "url": "https://anilist.co/anime/20665",
     "genres": [
       "Drama",
-      "Romance",
-      "Supernatural"
-    ],
-    "score": 85,
-    "studio": "CoMix Wave",
-    "runtime": 107
-  },
-  {
-    "title": "I Want to Eat Your Pancreas",
-    "section": "movies",
-    "status": "Completed",
-    "episodes": 1,
-    "year": 2018,
-    "note": "Movie · Movie",
-    "cover": "/anime/i-want-to-eat-your-pancrease.webp",
-    "url": "https://anilist.co/anime/99750",
-    "genres": [
-      "Drama",
+      "Music",
       "Romance",
       "Slice of Life"
     ],
     "score": 84,
-    "studio": "Studio VOLN",
-    "runtime": 108
-  },
-  {
-    "title": "Chainsaw Man",
-    "section": "more",
-    "status": "Completed",
-    "episodes": 12,
-    "year": 2022,
-    "cover": "/anime/chainsaw-man.webp",
-    "url": "https://anilist.co/anime/127230",
-    "genres": [
-      "Action",
-      "Drama",
-      "Horror",
-      "Supernatural"
-    ],
-    "score": 83,
-    "studio": "MAPPA",
-    "runtime": 25
-  },
-  {
-    "title": "Devilman Crybaby",
-    "section": "more",
-    "status": "Completed",
-    "episodes": 10,
-    "year": 2018,
-    "note": "ONA",
-    "cover": "/anime/devil-man-crybaby.webp",
-    "url": "https://anilist.co/anime/98460",
-    "genres": [
-      "Action",
-      "Drama",
-      "Horror",
-      "Psychological"
-    ],
-    "score": 76,
-    "studio": "Science SARU",
-    "runtime": 25
-  },
-  {
-    "title": "SPY x FAMILY",
-    "section": "more",
-    "status": "Completed",
-    "episodes": 12,
-    "year": 2022,
-    "cover": "/anime/spy-x-family.webp",
-    "url": "https://anilist.co/anime/140960",
-    "genres": [
-      "Action",
-      "Comedy",
-      "Slice of Life",
-      "Supernatural"
-    ],
-    "score": 83,
-    "studio": "CloverWorks",
-    "runtime": 24
-  },
-  {
-    "title": "Tokyo Revengers",
-    "section": "more",
-    "status": "Completed",
-    "episodes": 24,
-    "year": 2021,
-    "cover": "/anime/tokyo-revengers.webp",
-    "url": "https://anilist.co/anime/120120",
-    "genres": [
-      "Action",
-      "Drama",
-      "Romance",
-      "Supernatural"
-    ],
-    "score": 77,
-    "studio": "LIDENFILMS",
-    "runtime": 24
-  },
-  {
-    "title": "The Future Diary",
-    "section": "more",
-    "status": "Completed",
-    "episodes": 26,
-    "year": 2011,
-    "cover": "/anime/future-dairy.webp",
-    "url": "https://anilist.co/anime/10620",
-    "genres": [
-      "Action",
-      "Horror",
-      "Mystery",
-      "Psychological"
-    ],
-    "score": 69,
-    "studio": "Asread",
+    "studio": "A-1 Pictures",
     "runtime": 23
   },
   {
-    "title": "Baki Hanma",
-    "section": "more",
+    "title": "Tokyo Ghoul",
+    "section": "watched",
     "status": "Completed",
     "episodes": 12,
-    "year": 2021,
-    "note": "ONA",
-    "cover": "/anime/baki-hanma-son-of-orge.webp",
-    "url": "https://anilist.co/anime/124195",
+    "year": 2014,
+    "cover": "/anime/tokyo-ghoul.webp",
+    "url": "https://anilist.co/anime/20605",
     "genres": [
       "Action",
-      "Sports"
+      "Drama",
+      "Horror",
+      "Mystery"
     ],
     "score": 76,
-    "studio": "TMS Entertainment",
-    "runtime": 23
-  },
-  {
-    "title": "Boruto: Naruto Next Generations",
-    "section": "more",
-    "status": "Completed",
-    "episodes": 293,
-    "year": 2017,
-    "cover": "/anime/boruto.webp",
-    "url": "https://anilist.co/anime/97938",
-    "genres": [
-      "Action",
-      "Adventure",
-      "Fantasy"
-    ],
-    "score": 56,
     "studio": "Studio Pierrot",
     "runtime": 24
   },
   {
-    "title": "Zom 100: Bucket List of the Dead",
-    "section": "more",
-    "status": "Completed",
-    "episodes": 12,
-    "year": 2023,
-    "cover": "/anime/zom-100.webp",
-    "url": "https://anilist.co/anime/159831",
-    "genres": [
-      "Action",
-      "Adventure",
-      "Comedy",
-      "Horror"
-    ],
-    "score": 76,
-    "studio": "BUG FILMS",
-    "runtime": 24
-  },
-  {
-    "title": "Please Put Them On, Takamine-san",
-    "section": "more",
-    "status": "Completed",
-    "episodes": 12,
-    "year": 2025,
-    "cover": "/anime/please-put-them-on-me-takamine-san.webp",
-    "url": "https://anilist.co/anime/179965",
-    "genres": [
-      "Comedy",
-      "Ecchi",
-      "Romance",
-      "Slice of Life"
-    ],
-    "score": 58,
-    "studio": "LIDENFILMS",
-    "runtime": 24
-  },
-  {
-    "title": "Gangsta.",
-    "section": "more",
-    "status": "Completed",
-    "episodes": 12,
-    "year": 2015,
-    "cover": "/anime/gangsta.webp",
-    "url": "https://anilist.co/anime/20773",
-    "genres": [
-      "Action",
-      "Drama"
-    ],
-    "score": 72,
-    "studio": "Manglobe",
-    "runtime": 24
-  },
-  {
-    "title": "The God of High School",
-    "section": "more",
-    "status": "Completed",
-    "episodes": 13,
-    "year": 2020,
-    "cover": "/anime/god-of-high-school.webp",
-    "url": "https://anilist.co/anime/116006",
-    "genres": [
-      "Action",
-      "Fantasy"
-    ],
-    "score": 69,
-    "studio": "MAPPA",
-    "runtime": 24
-  },
-  {
-    "title": "Kakegurui",
-    "section": "more",
-    "status": "Completed",
-    "episodes": 12,
-    "year": 2017,
-    "cover": "/anime/kakegurui.webp",
-    "url": "https://anilist.co/anime/98314",
-    "genres": [
-      "Drama",
-      "Mystery",
-      "Psychological"
-    ],
-    "score": 70,
-    "studio": "MAPPA",
-    "runtime": 25
-  },
-  {
     "title": "Terror in Resonance",
-    "section": "more",
+    "section": "watched",
     "status": "Completed",
     "episodes": 11,
     "year": 2014,
-    "note": "Completed (11)",
     "cover": "/anime/terror-in-resonance.webp",
     "url": "https://anilist.co/anime/20661",
     "genres": [
@@ -883,74 +160,127 @@
     "runtime": 23
   },
   {
-    "title": "The Misfit of Demon King Academy",
-    "section": "more",
+    "title": "Grave of the Fireflies",
+    "section": "watched",
     "status": "Completed",
-    "episodes": 13,
-    "year": 2020,
-    "cover": "/anime/misfit-of-the-demon-king-academy.webp",
-    "url": "https://anilist.co/anime/112301",
+    "episodes": null,
+    "year": 1988,
+    "note": "Movie",
+    "cover": "/anime/grave-of-the-fireflies.webp",
+    "url": "https://anilist.co/anime/578",
     "genres": [
-      "Action",
-      "Comedy",
-      "Fantasy"
+      "Drama"
     ],
-    "score": 72,
-    "studio": "SILVER LINK.",
-    "runtime": 24
+    "score": 83,
+    "studio": "Studio Ghibli",
+    "runtime": 88
   },
   {
-    "title": "The Irregular at Magic High School",
-    "section": "more",
+    "title": "Death Parade",
+    "section": "watched",
     "status": "Completed",
-    "episodes": 26,
-    "year": 2014,
-    "note": "39+movie",
-    "cover": "/anime/the-irregualr-at-magic-high.webp",
-    "url": "https://anilist.co/anime/20458",
+    "episodes": 12,
+    "year": 2015,
+    "cover": "/anime/death-parade.webp",
+    "url": "https://anilist.co/anime/20931",
     "genres": [
-      "Action",
-      "Romance",
-      "Sci-Fi",
+      "Drama",
+      "Mystery",
+      "Psychological",
       "Supernatural"
     ],
-    "score": 70,
+    "score": 80,
     "studio": "MADHOUSE",
     "runtime": 23
   },
   {
-    "title": "Darwin's Game",
-    "section": "more",
+    "title": "Your Name",
+    "section": "watched",
     "status": "Completed",
-    "episodes": 11,
-    "year": 2020,
-    "cover": "/anime/darwin-games.webp",
-    "url": "https://anilist.co/anime/105190",
+    "episodes": null,
+    "year": 2016,
+    "note": "Movie",
+    "cover": "/anime/your-name.webp",
+    "url": "https://anilist.co/anime/21519",
+    "genres": [
+      "Drama",
+      "Romance",
+      "Supernatural"
+    ],
+    "score": 85,
+    "studio": "CoMix Wave",
+    "runtime": 107
+  },
+  {
+    "title": "Weathering With You",
+    "section": "watched",
+    "status": "Completed",
+    "episodes": null,
+    "year": 2019,
+    "note": "Movie",
+    "cover": "/anime/weathering-with-you.webp",
+    "url": "https://anilist.co/anime/106286",
+    "genres": [
+      "Drama",
+      "Romance",
+      "Slice of Life",
+      "Supernatural"
+    ],
+    "score": 81,
+    "studio": "CoMix Wave",
+    "runtime": 115
+  },
+  {
+    "title": "Code Geass",
+    "section": "watched",
+    "status": "Completed",
+    "episodes": 25,
+    "year": 2006,
+    "cover": "/anime/code-geass.webp",
+    "url": "https://anilist.co/anime/1575",
     "genres": [
       "Action",
-      "Mystery",
-      "Sci-Fi",
-      "Thriller"
+      "Drama",
+      "Mecha",
+      "Sci-Fi"
     ],
-    "score": 70,
-    "studio": "Nexus",
+    "score": 85,
+    "studio": "Sunrise",
     "runtime": 24
   },
   {
-    "title": "Ron Kamonohashi's Forbidden Deductions",
-    "section": "more",
+    "title": "Solo Leveling",
+    "section": "watched",
     "status": "Completed",
-    "episodes": 13,
-    "year": 2023,
-    "note": "2 seasons done",
-    "cover": "/anime/ron-kamonohashi-deranged-detective.webp",
-    "url": "https://anilist.co/anime/158926",
+    "episodes": 12,
+    "year": 2024,
+    "cover": "/anime/solo-leveling.webp",
+    "url": "https://anilist.co/anime/151807",
     "genres": [
-      "Drama",
-      "Mystery"
+      "Action",
+      "Adventure",
+      "Fantasy"
     ],
-    "score": 74,
-    "studio": "diomedéa",
-    "runtime": 25
+    "score": 80,
+    "studio": "A-1 Pictures",
+    "runtime": 24
+  },
+  {
+    "title": "Another",
+    "section": "watched",
+    "status": "Completed",
+    "episodes": 12,
+    "year": 2012,
+    "cover": "/anime/another.webp",
+    "url": "https://anilist.co/anime/11111",
+    "genres": [
+      "Horror",
+      "Mystery",
+      "Psychological",
+      "Supernatural"
+    ],
+    "score": 71,
+    "studio": "P.A.WORKS",
+    "runtime": 24
   }
 ]

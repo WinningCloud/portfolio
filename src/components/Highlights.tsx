@@ -45,7 +45,7 @@ export function HighlightCard({ item, layout = "marquee", number }: { item: High
                 sizes="(min-width: 768px) 20vw, 100vw"
                 quality={75}
                 className={cn(
-                  "saturate-[.78] transition-[filter,transform] duration-500 ease-out group-hover:saturate-100 motion-safe:group-hover:scale-[1.015]",
+                  "transition-transform duration-500 ease-out motion-safe:group-hover:scale-[1.015]",
                   // Documents are letterboxed, not cropped: a cover crop of a
                   // letter or an email throws away the part that proves it.
                   item.imageFit === "contain"
@@ -62,7 +62,7 @@ export function HighlightCard({ item, layout = "marquee", number }: { item: High
               fill
               sizes={`${item.cardWidth ?? 300}px`}
               quality={70}
-              className={`${item.imageFit === "contain" ? "object-contain" : "object-cover object-top"} grayscale transition-[filter,transform] duration-500 ease-out motion-safe:group-hover:scale-[1.025] group-hover:grayscale-0`}
+              className={`${item.imageFit === "contain" ? "object-contain" : "object-cover object-top"} transition-transform duration-500 ease-out motion-safe:group-hover:scale-[1.025]`}
               draggable={false}
             />
           ) : (

@@ -36,7 +36,7 @@ export const portfolio = {
   handles: {
     github: "WinningCloud",
     linkedin: "farhan6389",
-    x: "",
+    x: "FARHANMD569686",
     leetcode: "farhann_6389",
     codeforces: "",
     codechef: "",
@@ -79,8 +79,11 @@ export const portfolio = {
    */
   showPlaceholders: true,
 
-  /** The anime and music lists are still the template's samples, and say so. */
-  sampleAnimeMusic: true,
+  /**
+   * true fills an empty guestbook with notes marked "sample". They disappear on
+   * their own once the first real note is posted.
+   */
+  sampleGuestbook: true,
 
   /** Toggle optional sections off without deleting their code. */
   sections: {
@@ -96,7 +99,7 @@ export const portfolio = {
    */
   bios: {
     github: "Turning ideas into impactful code, one project at a time.",
-    x: "Handle coming soon",
+    x: "CTO at Heuristic IT Solutions. MERN, web and app development.",
     linkedin: "CTO at Heuristic IT Solutions | 7× Hackathon Winner | Agentic AI • Full-Stack • Automation",
   },
 

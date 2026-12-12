@@ -32,7 +32,56 @@ function timeAgo(iso: string) {
   );
 }
 
+/**
+ * Stand-ins for an empty guestbook. Each is marked "sample" and none carries a
+ * person's name, so nobody can mistake it for something a visitor really wrote.
+ */
+const SAMPLE_NOTES = [
+  "Just dropped by. The site looks really clean!",
+  "Tried KeyRush. My typing speed is not something we will discuss.",
+  "The year selector on the GitHub graph is a nice touch.",
+  "Waiting for more hackathon photos. Add them soon!",
+];
+
+export function SampleNotes() {
+  return (
+    <div className="grid gap-3 sm:grid-cols-2">
+      {SAMPLE_NOTES.map((body) => (
+        <div
+          key={body}
+          className="flex flex-col gap-2 rounded-[6px] border border-dashed border-black/15 bg-zinc-50 p-3.5 dark:border-white/10 dark:bg-[#09090b]"
+        >
+          <div className="flex items-center gap-2">
+            <span className="flex size-[22px] items-center justify-center rounded-full bg-zinc-200 dark:bg-zinc-800">
+              <MessageSquare className="h-3 w-3 text-zinc-500 dark:text-zinc-400" aria-hidden="true" />
+            </span>
+            <span className="text-[12.5px] font-semibold text-zinc-800 dark:text-zinc-200">Friend</span>
+            <span className="ml-auto shrink-0 font-mono text-[10px] uppercase tracking-[0.14em] text-zinc-400 dark:text-zinc-600">
+              sample
+            </span>
+          </div>
+          <p className="text-[13px] leading-relaxed text-zinc-600 dark:text-zinc-300">{body}</p>
+        </div>
+      ))}
+    </div>
+  );
+}
+
 export function GuestbookNotes({ notes, total }: { notes: GuestbookNote[]; total: number }) {
+  if (notes.length === 0 && portfolio.sampleGuestbook) {
+    return (
+      <div className="flex flex-col gap-3">
+        <SampleNotes />
+        <Link
+          href="/guestbook"
+          className="inline-flex items-center justify-center gap-1.5 self-center rounded-[6px] border border-black/5 bg-zinc-50 px-3 py-1.5 font-mono text-[10px] uppercase tracking-[0.16em] text-zinc-400 transition-colors hover:text-zinc-700 dark:border-white/5 dark:bg-[#09090b] dark:text-zinc-600 dark:hover:text-zinc-300"
+        >
+          Sign the guestbook
+        </Link>
+      </div>
+    );
+  }
+
   if (notes.length === 0) {
     return (
       <Link

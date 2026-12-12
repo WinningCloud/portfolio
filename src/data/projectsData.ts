@@ -74,6 +74,8 @@ export interface Project {
    * voice-over, so it is never autoplayed - `src` becomes its poster frame.
    */
   video?: string;
+  /** Extra screenshots and photos shown under the stack on the detail page. */
+  gallery?: { src: string; alt: string }[];
   status: ProjectStatus;
   starsText?: string;
   backgroundImage?: string;
@@ -115,13 +117,20 @@ export const projectsData: Project[] = [
     slug: "catch-the-con",
     title: "Catch the Con",
     imageTitle: "An AI voice host runs the scam. The room tries to spot it.",
-    src: "/project-image/catch-the-con.webp",
+    src: "/project-image/catch-the-con-game.webp",
     description:
       "A real-time multiplayer scam-awareness game, joined by QR code and run by an AI voice host. Agents tag the manipulation tactics - urgency, fear, authority - in the live call transcript. Consent first: fake OTPs only, fictional brands, and no stored recordings. 1st prize at the CresIgnite finals.",
     tech: ["react", "node", "express", "mongodb", "socketio", "elevenlabs", "n8n", "deepseek"],
     github: "",
-    status: "demo",
+    live: "https://catch-the-con.vercel.app",
+    status: "live",
     backgroundImage: "/hover-1.webp",
+    gallery: [
+      { src: "/project-gallery/catch-the-con/lobby.webp", alt: "The lobby: players join the room by QR code" },
+      { src: "/project-gallery/catch-the-con/award.webp", alt: "1st prize at the CresIgnite finals" },
+      { src: "/project-gallery/catch-the-con/team.webp", alt: "The team with their certificates and the game" },
+      { src: "/project-gallery/catch-the-con/certificate.webp", alt: "With the certificate and the game" },
+    ],
     hasPin: true,
   },
   {
@@ -136,19 +145,56 @@ export const projectsData: Project[] = [
     live: "https://biotwin-live.vercel.app",
     status: "live",
     backgroundImage: "/hover-2.webp",
+    gallery: [
+      { src: "/project-gallery/biotwin-live/alarm.webp", alt: "The twin flags a probe that disagrees with the model" },
+      { src: "/project-gallery/biotwin-live/score.webp", alt: "Batch score, with probe reading against reality" },
+      { src: "/project-gallery/biotwin-live/batch.webp", alt: "A glowing batch on the bench" },
+      { src: "/project-gallery/biotwin-live/microscope.webp", alt: "The microscope station in the 3D lab" },
+      { src: "/project-gallery/biotwin-live/team.webp", alt: "1st prize at BioByte 2K26" },
+    ],
+    hasPin: true,
+  },
+  {
+    slug: "brickfields",
+    title: "Brickfields India",
+    imageTitle: "One platform from property enquiry to inspection report.",
+    src: "/project-image/brickfields.webp",
+    description:
+      "A property inspection platform for a Hyderabad property care company, with four staff roles and a public booking form: jobs assigned by region, three-stage Razorpay payments, OTP-verified technician arrival and branded PDF reports. Built front to back with the UltraGITS team during my internship.",
+    tech: ["react", "node", "express", "mongodb", "socketio", { label: "Razorpay" }, { label: "Puppeteer" }],
+    github: "",
+    status: "demo",
+    backgroundImage: "/hover-4.webp",
+    gallery: [
+      { src: "/project-gallery/brickfields/manager.webp", alt: "Manager dashboard: assigned, accepted and completed work" },
+      { src: "/project-gallery/brickfields/enquiry.webp", alt: "One enquiry with its manager, service provider and technicians" },
+      { src: "/project-gallery/brickfields/assign.webp", alt: "A service provider assigns technicians to a job" },
+      { src: "/project-gallery/brickfields/technician-mobile.webp", alt: "Technician on the phone: assignments, departure and OTP check" },
+      { src: "/project-gallery/brickfields/checklist-designer.webp", alt: "The admin designs the master inspection checklist" },
+      { src: "/project-gallery/brickfields/checklist-technician.webp", alt: "The technician fills it in on site, with severity and photos" },
+      { src: "/project-gallery/brickfields/report.webp", alt: "Pages from a sample inspection report" },
+      { src: "/project-gallery/brickfields/payment.webp", alt: "Final payment e-mail, adjusted after the site audit" },
+    ],
     hasPin: true,
   },
   {
     slug: "autonova",
     title: "AutoNova",
     imageTitle: "A team of agents that runs your social media.",
-    src: "/project-image/autonova.webp",
+    src: "/project-image/autonova-queue.webp",
     description:
       "Onboard a brand once and a 3-agent n8n pipeline researches, writes and publishes its content to Instagram, Facebook, LinkedIn and X. Demonstrated live at Project Expo 2026 with real campaigns for a local coffee shop, where it took 1st prize in the Agentic AI domain.",
     tech: ["n8n", "fastapi", "react", "mongodb", "llm"],
     github: "",
     status: "building",
     backgroundImage: "/hover-3.webp",
+    gallery: [
+      { src: "/project-gallery/autonova/architecture.webp", alt: "System architecture" },
+      { src: "/project-gallery/autonova/workflow.webp", alt: "The agent pipeline in n8n" },
+      { src: "/project-gallery/autonova/published.webp", alt: "Published Instagram posts in the dashboard" },
+      { src: "/project-gallery/autonova/instagram.webp", alt: "Generated posts published on Instagram" },
+      { src: "/project-gallery/autonova/award.webp", alt: "1st prize, Agentic AI domain, Project Expo 2026" },
+    ],
     hasPin: true,
   },
   {
@@ -163,6 +209,13 @@ export const projectsData: Project[] = [
     live: "https://ciic-portal.vercel.app",
     status: "live",
     backgroundImage: "/hover-4.webp",
+    gallery: [
+      { src: "/project-gallery/cisc-talent-bridge/student.webp", alt: "Student dashboard" },
+      { src: "/project-gallery/cisc-talent-bridge/internships.webp", alt: "Browsing open internships" },
+      { src: "/project-gallery/cisc-talent-bridge/admin.webp", alt: "Admin overview" },
+      { src: "/project-gallery/cisc-talent-bridge/startup.webp", alt: "Startup dashboard" },
+      { src: "/project-gallery/cisc-talent-bridge/launch.webp", alt: "Launch at BECREZ Carnival 2026" },
+    ],
     hasPin: true,
   },
   {
@@ -176,6 +229,9 @@ export const projectsData: Project[] = [
     github: "",
     status: "demo",
     backgroundImage: "/hover-5.webp",
+    gallery: [
+      { src: "/project-gallery/researchpilot-ai/certificate.webp", alt: "2nd place at the AI Buildathon" },
+    ],
     hasPin: false,
   },
   {
@@ -190,6 +246,11 @@ export const projectsData: Project[] = [
     live: "https://keyrush-pi.vercel.app",
     status: "live",
     backgroundImage: "/hover-6.webp",
+    gallery: [
+      { src: "/project-gallery/keyrush/dashboard.webp", alt: "Snippet library by difficulty and language" },
+      { src: "/project-gallery/keyrush/typing.webp", alt: "Typing real code, with speed and accuracy" },
+      { src: "/project-gallery/keyrush/leaderboard.webp", alt: "Leaderboard" },
+    ],
     hasPin: false,
   },
   {
@@ -204,6 +265,12 @@ export const projectsData: Project[] = [
     live: "https://mirage-ai-lemon.vercel.app",
     status: "live",
     backgroundImage: "/hover-7.webp",
+    gallery: [
+      { src: "/project-gallery/mirage-ai/how-it-works.webp", alt: "How a scan works" },
+      { src: "/project-gallery/mirage-ai/analysis-methods.webp", alt: "The 17 forensic and frequency-domain methods" },
+      { src: "/project-gallery/mirage-ai/capabilities.webp", alt: "What the verdicts explain" },
+      { src: "/project-gallery/mirage-ai/architecture.webp", alt: "System architecture" },
+    ],
     hasPin: false,
   },
   {

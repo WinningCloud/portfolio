@@ -5,6 +5,8 @@ import { CommandMenu } from "@/components/command-menu";
 import { CurrentTime } from "@/components/CurrentTime";
 import { FooterBackground } from "@/components/FooterBackground";
 import { Guestbook } from "@/components/Guestbook";
+import { SampleNotes } from "@/components/GuestbookNotes";
+import { getGuestbook } from "@/lib/stats/guestbook";
 import { ThemeToggle } from "@/components/theme-toggle";
 import { portfolio } from "~/portfolio.config";
 
@@ -23,7 +25,9 @@ const verticalDots = {
   WebkitMaskImage: "repeating-linear-gradient(to bottom, black 0, black 1px, transparent 1px, transparent 6px)",
 };
 
-export default function GuestbookPage() {
+export default async function GuestbookPage() {
+  const { total } = await getGuestbook();
+
   return (
     <div className="relative min-h-screen w-full overflow-x-hidden bg-white transition-colors duration-300 dark:bg-black">
       <div className="pointer-events-none absolute bottom-0 left-[30%] top-0 hidden w-0 border-r border-black/30 dark:border-white/[0.15] md:block" style={verticalDots} />
@@ -87,6 +91,12 @@ export default function GuestbookPage() {
         </div>
 
         <Guestbook />
+
+        {total === 0 && portfolio.sampleGuestbook && (
+          <div className="mt-4">
+            <SampleNotes />
+          </div>
+        )}
 
         <div className="relative mt-4">
           <div className="pointer-events-none absolute -left-[100vw] -right-[100vw] bottom-0 h-0 border-b border-black/30 dark:border-white/[0.15]" style={horizontalDots} />

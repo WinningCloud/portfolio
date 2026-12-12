@@ -1,0 +1,7 @@
+# Never upload these to Vercel: private source material and local secrets.
+/my-details
+/PLACEHOLDERS.md
+.env*
+node_modules
+.next
+.git

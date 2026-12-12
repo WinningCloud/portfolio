@@ -192,10 +192,10 @@ export default async function Home() {
                   {...(social.href
                     ? { as: "a" as const, href: social.href, target: "_blank", rel: "noopener noreferrer" }
                     : { as: "span" as const, title: placeholderTitle })}
-                  variant="secondary"
+                  variant="primary"
                   className="px-3 py-1.5 !text-[12px]"
                 >
-                  <div className="flex items-center gap-1.5 opacity-70 group-hover:opacity-100 transition-opacity duration-300">
+                  <div className="flex items-center gap-1.5 opacity-100">
                     {social.name === 'LeetCode' ? (
                       <SiLeetcode className="w-3.5 h-3.5" aria-hidden="true" />
                     ) : (
@@ -214,10 +214,10 @@ export default async function Home() {
               href={portfolio.resume}
               target="_blank"
               rel="noopener noreferrer"
-              variant="secondary"
+              variant="primary"
               className="px-3 py-1.5 !text-[12px]"
             >
-              <div className="flex items-center gap-1.5 opacity-70 group-hover:opacity-100 transition-opacity duration-300">
+              <div className="flex items-center gap-1.5 opacity-100">
                 <svg viewBox="0 0 24 24" className="w-3.5 h-3.5" fill="none" stroke="currentColor" strokeWidth="2">
                   <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
                   <polyline points="14 2 14 8 20 8" />
@@ -236,10 +236,10 @@ export default async function Home() {
                 {...(buyMeACoffeeLink
                   ? { as: "a" as const, href: buyMeACoffeeLink, target: "_blank", rel: "noopener noreferrer" }
                   : { as: "span" as const, title: placeholderTitle })}
-                variant="secondary"
+                variant="primary"
                 className="px-3 py-1.5 !text-[12px]"
               >
-                <div className="flex items-center gap-1.5 opacity-70 group-hover:opacity-100 transition-opacity duration-300">
+                <div className="flex items-center gap-1.5 opacity-100">
                   <Coffee className="w-3.5 h-3.5" aria-hidden="true" />
                   Buy me a coffee
                 </div>

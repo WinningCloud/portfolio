@@ -42,6 +42,7 @@ export async function POST() {
     // prerendered output. The docs are explicit that these are separate and may
     // need to be used together, and this bug is what "may" looks like.
     revalidatePath("/");
+    revalidatePath("/guestbook");
 
     const total = await getLiveGuestbookTotal().catch(() => null);
     return Response.json({ revalidated: true, total });

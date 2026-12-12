@@ -154,9 +154,7 @@ export function AnimeGrid() {
                   <p className="max-h-[11rem] overflow-y-auto text-[13px] leading-relaxed text-zinc-600 dark:text-zinc-400">
                     {open.synopsis}
                   </p>
-                ) : (
-                  <p className="text-[13px] italic text-zinc-400 dark:text-zinc-600">No synopsis on file.</p>
-                )}
+                ) : null}
 
                 <div className="h-px bg-black/30 dark:bg-white/[0.15]" style={dashedX} />
 

@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import Image from "next/image";
-import { tint } from "@/data/colors";
 import Link from "next/link";
 import { ArrowLeft } from "lucide-react";
 import { CommandMenu } from "@/components/command-menu";
@@ -9,14 +8,12 @@ import { FooterBackground } from "@/components/FooterBackground";
 import { ThemeToggle } from "@/components/theme-toggle";
 import { AnimeGrid } from "@/components/AnimeGrid";
 import { animeList, animeStats } from "@/data/animeData";
-import { albums, musicScenes, nowPlaying } from "@/data/musicData";
+import { onRepeat, songs } from "@/data/musicData";
 import { portfolio } from "~/portfolio.config";
 
 export const metadata: Metadata = {
   title: `Anime & Music | ${portfolio.name}`,
-  description: portfolio.sampleAnimeMusic
-    ? "Anime and music, list coming soon."
-    : `Everything ${portfolio.name} has watched, and what is on repeat while building.`,
+  description: `What ${portfolio.name} watches, and what is on repeat while building.`,
 };
 
 const horizontalDots = {
@@ -84,7 +81,7 @@ export default function AnimePage() {
               <h1 className="mb-0.5 text-[20px] font-bold leading-none tracking-tight text-zinc-800 [text-shadow:-1.5px_0_0_rgba(0,200,255,0.3),1.5px_0_0_rgba(255,80,0,0.3)] dark:text-zinc-100 dark:[text-shadow:-1.5px_0_0_rgba(0,200,255,0.6),1.5px_0_0_rgba(255,80,0,0.6)] sm:text-[24px]">
                 Anime &amp; Music
               </h1>
-              <p className="text-[12px] text-zinc-500 dark:text-zinc-400">{portfolio.sampleAnimeMusic ? "Sample picks, mine are on the way" : "What I watch, and what is on repeat"}</p>
+              <p className="text-[12px] text-zinc-500 dark:text-zinc-400">What I watch, and what is on repeat</p>
             </div>
           </div>
 
@@ -128,91 +125,40 @@ export default function AnimePage() {
         <div className="flex items-center justify-between gap-4 py-5">
           <h2 className="text-[15px] font-bold tracking-tight text-zinc-900 dark:text-zinc-100">Music</h2>
           <span className="shrink-0 font-mono text-[10px] uppercase tracking-[0.14em] text-zinc-400 dark:text-zinc-600">
-            {musicScenes.length} scenes
-          </span>
-        </div>
-
-        <div className="grid gap-6 lg:grid-cols-[1fr_320px]">
-          <div className="flex flex-col gap-5">
-            {musicScenes.map((s) => (
-              <div key={s.scene}>
-                <p className="font-mono text-[10px] font-medium uppercase tracking-wider text-zinc-400 dark:text-zinc-600">
-                  {s.scene}
-                </p>
-                <div className="mt-2 flex flex-wrap gap-1.5">
-                  {s.artists.map((a) => (
-                    <span
-                      key={a}
-                      style={tint(a)}
-                      className="tint-chip tint-text rounded-[6px] border border-black/30 bg-zinc-100 px-2.5 py-1 text-[12.5px] font-medium text-zinc-600 transition-colors hover:text-zinc-900 dark:border-white/[0.15] dark:bg-[#0a0a0a] dark:text-zinc-400 dark:hover:text-zinc-200"
-                    >
-                      {a}
-                    </span>
-                  ))}
-                </div>
-              </div>
-            ))}
-          </div>
-
-          <div className="relative">
-            <div className="pointer-events-none absolute -inset-[4px] rounded-[10px] border border-black/5 dark:border-white/5" />
-            <div className="relative overflow-hidden rounded-[6px] border border-black/5 bg-zinc-50 p-3 dark:border-white/5 dark:bg-[#09090b]">
-              <div className="flex items-baseline gap-2 pb-2.5">
-                <p className="font-mono text-[10px] font-medium uppercase tracking-wider text-zinc-400 dark:text-zinc-600">
-                  On repeat
-                </p>
-                <span className="font-mono text-[10px] text-zinc-400 dark:text-zinc-600">{nowPlaying.artist}</span>
-              </div>
-              <div className="overflow-hidden rounded-[10px]">
-                <iframe
-                  title={`${nowPlaying.title} by ${nowPlaying.artist} on Spotify`}
-                  src={`https://open.spotify.com/embed/track/${nowPlaying.trackId}?utm_source=generator`}
-                  width="100%"
-                  height="352"
-                  frameBorder="0"
-                  loading="lazy"
-                  allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
-                  className="block w-full"
-                />
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <div className="flex items-center justify-between gap-4 pb-3 pt-8">
-          <h3 className="font-mono text-[10px] font-medium uppercase tracking-wider text-zinc-400 dark:text-zinc-600">
-            Albums on rotation
-          </h3>
-          <span className="shrink-0 font-mono text-[10px] uppercase tracking-[0.14em] text-zinc-400 dark:text-zinc-600">
-            {String(albums.length).padStart(2, "0")} records
+            {songs.length} songs
           </span>
         </div>
 
         <div className="grid grid-cols-2 gap-4 sm:grid-cols-3">
-          {albums.map((album) => (
+          {songs.map((song) => (
             <a
-              key={album.id}
-              href={`https://open.spotify.com/album/${album.id}`}
+              key={song.id}
+              href={`https://open.spotify.com/track/${song.id}`}
               target="_blank"
               rel="noopener noreferrer"
               className="group flex flex-col gap-2 rounded-[6px] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-zinc-500"
             >
               <div className="relative aspect-square overflow-hidden rounded-[6px] border border-black/5 bg-zinc-100 dark:border-white/5 dark:bg-[#0a0a0a]">
                 <Image
-                  src={album.cover}
-                  alt={`${album.title} by ${album.artist}`}
+                  src={song.cover}
+                  alt={`Cover art for ${song.title} by ${song.artist}`}
                   fill
-                  sizes="(min-width: 1024px) 18vw, 45vw"
+                  sizes="(min-width: 640px) 180px, 45vw"
                   quality={75}
                   className="object-cover transition-transform duration-500 ease-out motion-safe:group-hover:scale-[1.03]"
                 />
+                {song.id === onRepeat.id && (
+                  <span className="absolute left-1.5 top-1.5 rounded-[4px] bg-black/70 px-1.5 py-0.5 font-mono text-[9px] uppercase tracking-wider text-white">
+                    On repeat
+                  </span>
+                )}
               </div>
               <div className="flex flex-col gap-0.5">
                 <p className="truncate text-[12.5px] font-medium text-zinc-800 dark:text-zinc-200">
-                  {album.title}
+                  {song.title}
                 </p>
                 <p className="truncate font-mono text-[10px] text-zinc-400 dark:text-zinc-600">
-                  {album.artist} · {album.year}
+                  {song.artist}
                 </p>
               </div>
             </a>
